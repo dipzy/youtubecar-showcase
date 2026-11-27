@@ -1,0 +1,10 @@
+# Copiar para local.properties (não versionar).
+sdk.dir=/caminho/para/Android/sdk
+
+# YouTube Data API v3 — chave só para chamadas públicas (pesquisa sem login).
+# Criar em: Google Cloud Console → APIs → YouTube Data API v3 → Credenciais
+YOUTUBE_API_KEY=
+
+# OAuth 2.0 Client ID (tipo Android + Web se necessário).
+# Google Cloud Console → Credenciais → ID cliente OAuth
+GOOGLE_OAUTH_CLIENT_ID=

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Parado</string>
+    <string name="car_app_name">Parado</string>
+    <string name="hint_url">Colar ligação YouTube (https://…)</string>
+    <string name="hint_search">Pesquisar no YouTube (no telemóvel)</string>
+    <string name="btn_set_video">Definir vídeo para o carro</string>
+    <string name="btn_search">Abrir pesquisa</string>
+    <string name="current_video">Vídeo escolhido: %1$s</string>
+    <string name="no_video_yet">A fila está vazia — partilha um vídeo ou escolhe uma fonte.</string>
+    <string name="search_on_phone">Pesquisa YouTube</string>
+    <string name="aa_play">Reproduzir</string>
+    <string name="aa_pause">Pausar</string>
+    <string name="aa_parked_required">Paragem obrigatória</string>
+    <string name="aa_moving_message">O carro está em movimento. O vídeo está oculto e em pausa por segurança.</string>
+    <string name="aa_no_video">A fila está vazia. No telemóvel, partilha um vídeo ou escolhe uma fonte em Fontes.</string>
+    <string name="aa_waiting_park">Ligue o Android Auto e pare o veículo para ver o vídeo.</string>
+    <string name="notif_channel">Reprodução Parado</string>
+    <string name="notif_channel_desc">Controlos de áudio com o carro em movimento</string>
+    <string name="notif_prev">Anterior</string>
+    <string name="notif_next">Seguinte</string>
+    <string name="aa_play_queue">▶ Reproduzir fila</string>
+    <string name="aa_play_queue_hint">Inicia o vídeo atual no leitor</string>
+    <string name="aa_phone_hint">No telemóvel: Partilhar → Parado</string>
+    <string name="aa_tap_player">Toca para abrir o leitor</string>
+    <string name="aa_queue_title">Fila</string>
+    <string name="aa_queue_count">%1$d na fila</string>
+    <string name="aa_search">Pesquisa</string>
+    <string name="aa_subscriptions">Subscrições</string>
+    <string name="aa_feed">Novidades</string>
+    <string name="aa_watch_later">Ver mais tarde</string>
+    <string name="aa_phone_only_title">Mais vídeos no telemóvel</string>
+    <string name="aa_phone_only_body">Partilhar no YouTube ou APK com chave API</string>
+    <string name="widget_description">Fila do carro — toca para abrir a app</string>
+    <string name="widget_empty_title">Nada na fila</string>
+    <string name="widget_empty_subtitle">Partilha um vídeo ou escolhe uma fonte</string>
+    <string name="widget_queue_count">%1$d vídeo(s) — toca para abrir</string>
+    <string name="aa_vol_up">Vol +</string>
+    <string name="aa_vol_down">Vol −</string>
+</resources>

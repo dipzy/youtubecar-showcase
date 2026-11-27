@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mosaico do ecrã inicial do Android Auto: fundo colorido + símbolo branco. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#FF2D55"
+        android:pathData="M14,0h20a14,14 0,0 1,14,14v20a14,14 0,0 1,-14,14h-20a14,14 0,0 1,-14,-14v-20a14,14 0,0 1,14,-14z" />
+    <group
+        android:translateX="11"
+        android:translateY="11"
+        android:scaleX="1.0833"
+        android:scaleY="1.0833">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M8,5v14l11,-7z" />
+    </group>
+</vector>

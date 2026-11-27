@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<automotiveApp xmlns:android="http://schemas.android.com/apk/res/android">
+  <!-- Navigation + template: surface de vídeo via Car App Library (padrão usado por projetos como Fermata). -->
+  <uses name="navigation" />
+  <uses name="template" />
+</automotiveApp>
